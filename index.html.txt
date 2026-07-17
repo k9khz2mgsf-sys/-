@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منيو برجر وقهوة - معرض التصاميم</title>
+    <style>
+        /* استيراد خط كابرو الاحترافي من جوجل */
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap');
+        
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* الجزء العلوي (الهيدر) */
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+            border-bottom: 4px solid #ff9f43;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #ff9f43;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            padding: 0 20px;
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 30px;
+            position: relative;
+            color: #fff;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #ff9f43;
+            margin: 10px auto 0;
+        }
+
+        /* شبكة عرض المنيو */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        /* بطاقة الصنف */
+        .menu-item {
+            background-color: #1e1e1e;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid #333;
+        }
+
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(255, 159, 67, 0.2);
+        }
+
+        .item-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background-color: #2a2a2a;
+        }
+
+        .item-info {
+            padding: 20px;
+        }
+
+        .item-title {
+            font-size: 1.3rem;
+            color: #fff;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .item-price {
+            color: #ff9f43;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .item-desc {
+            font-size: 0.95rem;
+            color: #aaa;
+        }
+
+        /* أسفل الصفحة (الفوتير) */
+        footer {
+            background-color: #0a0a0a;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px;
+            font-size: 0.9rem;
+            border-top: 1px solid #222;
+        }
+
+        footer p a {
+            color: #ff9f43;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الهيدر ترحيبي -->
+    <header>
+        <h1>برجر & قهوة مختصة</h1>
+        <p>مرحباً بك في منيو أحلامك! تصفح تشكيلتنا الفاخرة من البرجر المشوي والقهوة الغنية المصنوعة بحب.</p>
+    </header>
+
+    <!-- المنيو الرئيسي -->
+    <div class="container">
+        <h2 class="section-title">قائمة الطعام والشغل الخاص بك</h2>
+        
+        <div class="menu-grid">
+            <!-- الصنف 1 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80" alt="كلاسيك برجر" class="item-image">
+                <div class="item-info">
+                    <div class="item-title">
+                        <span>كلاسيك برجر</span>
+                        <span class="item-price">35 ر.س</span>
+                    </div>
+                    <p class="item-desc">شريحة لحم أنجوس فاخرة مشوية على اللهب، جبنة شيدر ذائبة، خس، طماطم، وصلصتنا السرية المميزة.</p>
+                </div>
+            </div>
+
+            <!-- الصنف 2 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=500&q=80" alt="برجر دجاج مقرمش" class="item-image">
+                <div class="item-info">
+                    <div class="item-title">
+                        <span>برجر دجاج مقرمش</span>
+                        <span class="item-price">32 ر.س</span>
+                    </div>
+                    <p class="item-desc">صدر دجاج مقرمش ومتبل بالخلطة الخاصة، ملفوف حامض، مايونيز بالثوم، وخبز البطاطس الطري.</p>
+                </div>
+            </div>
+
+            <!-- الصنف 3 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=80" alt="سبانيش لاتيه" class="item-image">
+                <div class="item-info">
+                    <div class="item-title">
+                        <span>سبانيش لاتيه بارد</span>
+                        <span class="item-price">22 ر.س</span>
+                    </div>
+                    <p class="item-desc">إسبريسو غني ومزدوج مع الحليب المكثف المحلى والحليب الطازج والثلج لإنعاش يومك.</p>
+                </div>
+            </div>
+
+            <!-- الصنف 4 -->
+            <div class="menu-item">
+                <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=500&q=80" alt="قهوة مقطرة V60" class="item-image">
+                <div class="item-info">
+                    <div class="item-title">
+                        <span>قهوة مقطرة V60</span>
+                        <span class="item-price">25 ر.س</span>
+                    </div>
+                    <p class="item-desc">حبوب بن مختصة ومحمصة بعناية، محضرة بالتقطير الاحترافي لتستمتع بإيحاءات الفاكهة والشوكولاتة.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer>
+        <p>جميع الحقوق محفوظة © 2026 | تم التطميم بواسطة <a href="#">اسمك أو اسم اللوجو الخاص بك هنا</a></p>
+    </footer>
+
+</body>
+</html>
